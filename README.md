@@ -1,6 +1,6 @@
 # Hi! I'm Edgar
 
-I'm a Computer Engineering student at the Faculty of Engineering (UNAM) __(84.47%)__. Currently I'm in the tenth semester of university.
+I'm a Computer Engineering student at the Faculty of Engineering (UNAM) __(94.06%)__. Currently I'm in the last semester of university.
 
 I'm interested in mobile apps, web, and computer graphics development.
 
