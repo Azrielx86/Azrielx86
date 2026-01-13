@@ -1,10 +1,10 @@
 # Hi! I'm Edgar
 
-I'm a Computer Engineering student at the Faculty of Engineering (UNAM) __(94.06%)__. Currently I'm in the last semester of university.
+I'm a Computer Engineering student at the Faculty of Engineering (UNAM) __(100%)__. Currently I'm working towards obtaining a university degree.
 
-I'm interested in mobile apps, web, and computer graphics development.
+I'm interested in mobile apps, backend web, and computer graphics development.
 
-Sometimes I like to do some stuff with microcontrollers, more like a hobbie :eyes:
+Sometimes I like to do some stuff with microcontrollers, more as a hobbie :eyes:
 
 ## Skills
 
@@ -30,10 +30,6 @@ Sometimes I like to do some stuff with microcontrollers, more like a hobbie :eye
 ## Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=Azrielx86&show_icons=true&theme=gotham)
-
-### Contributions
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Azrielx86&theme=gotham)](https://git.io/streak-stats)
 
 ### What I listen to :eyes:
 
