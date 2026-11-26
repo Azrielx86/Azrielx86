@@ -2,7 +2,7 @@
 
 I'm a Computer Engineering student at the Faculty of Engineering (UNAM) __(100%)__. Currently I'm working towards obtaining a university degree.
 
-I'm interested in mobile apps, backend web, and computer graphics development.
+I'm interested in cloud services, and computer graphics development.
 
 Sometimes I like to do some stuff with microcontrollers, more as a hobbie :eyes:
 
@@ -25,7 +25,7 @@ Sometimes I like to do some stuff with microcontrollers, more as a hobbie :eyes:
 
 ## Most used Languages
 
-![My Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Azrielx86&theme=gotham&layout=compact&hide=HTML,CSS,SCSS,VHDL,Assembly,ShaderLab,PHP,HLSL&exclude_repo=ProyectoFinalPOO,PracticasComputoGrafico_2024-1)
+![My Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Azrielx86&theme=gotham&layout=compact&hide=HTML,CSS,SCSS,VHDL,Assembly,ShaderLab,PHP,HLSL,Jupyter%20Notebook&exclude_repo=ProyectoFinalPOO,PracticasComputoGrafico_2024-1)
 
 ## Stats
 
